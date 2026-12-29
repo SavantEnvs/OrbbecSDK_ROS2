@@ -1,0 +1,9 @@
+project: savantenvs/OrbbecSDK_ROS2
+target: fuzz_filter_config
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_filter_config/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_filter_config
+    libfuzzer: true
+    timeout: 5
